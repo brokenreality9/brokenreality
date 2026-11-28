@@ -323,7 +323,7 @@ footer .brand{justify-content:center;margin-bottom:10px;color:#fff}
           <li>6 copy-paste prompts (script, video, fixes, covers, titles)</li>
           <li>Pre-upload checklist</li>
         </ul>
-        <a class="cta buy" href="#" style="width:100%">Buy now · $5</a>
+        <a class="cta" href="https://payhip.com/b/M26bu" style="width:100%">Buy now · $5</a>
         <p class="safe">🔒 Secure payment with PayPal or card · The kit lands in your email instantly</p>
       </div>
     </div>
@@ -356,7 +356,7 @@ footer .brand{justify-content:center;margin-bottom:10px;color:#fff}
 <div class="buybar" id="buybar">
   <div class="wrap">
     <div class="p"><b>$5</b><span>one-time</span><small>Instant download</small></div>
-    <a class="cta buy" href="#">Get the guide</a>
+    <a class="cta" href="https://payhip.com/b/M26bu">Get the guide</a>
   </div>
 </div>
 
@@ -366,12 +366,6 @@ footer .brand{justify-content:center;margin-bottom:10px;color:#fff}
 const BUY_URL = "https://payhip.com/b/M26bu";
 /* ========================================================= */
 document.getElementById('y').textContent = new Date().getFullYear();
-const ready = BUY_URL.startsWith('http');
-document.querySelectorAll('a.buy').forEach(a => {
-  if (a.getAttribute('href') === '#precio' && !a.closest('.buybar') && !a.closest('.price-in')) return; // scroll links
-  a.href = ready ? BUY_URL : '#precio';
-  if (ready) { a.target = '_blank'; a.rel = 'noopener'; }
-});
 const bar = document.getElementById('buybar');
 const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .12 });
 document.querySelectorAll('.rv').forEach(el => io.observe(el));
